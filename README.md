@@ -26,3 +26,9 @@ Link: https://risco-evasao-escolar-etbpabojh8uhkm8ybnt426.streamlit.app/
    git clone https://github.com/rsrjuniorr/risco-evasao-escolar.git
    cd risco-evasao-escolar
    ```
+
+## Declaração de Uso de Inteligência Artificial
+
+Foram utilizadas ferramentas de Inteligência Artificial como apoio durante o desenvolvimento deste projeto, auxiliando na elaboração, revisão e organização do código, bem como na identificação e correção de possíveis erros.
+
+A implementação, os testes e a validação das funcionalidades foram realizados no contexto do desenvolvimento do projeto, com revisão do conteúdo gerado pelas ferramentas utilizadas.
