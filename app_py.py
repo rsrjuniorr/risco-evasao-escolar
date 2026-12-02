@@ -80,23 +80,12 @@ modelo = joblib.load("modelo_evasao.pkl")
 # ==========================================
 st.markdown("""
 <style>
-    /* Corrige a cor dos textos nas caixas de alerta */
-    div[data-testid="stAlert"] p,
-    div[data-testid="stAlert"] span,
-    div[data-testid="stAlert"] strong {
-        color: inherit !important;
-    }
-
-    /* Correção para caixas com fundo escuro */
-    div[data-testid="stAlert"] [data-testid="stAlertContent"] {
+    div[data-testid="stAlert"] {
         color: #FFFFFF !important;
     }
 
-    /* Preserva a legibilidade no tema claro */
-    @media (prefers-color-scheme: light) {
-        div[data-testid="stAlert"] [data-testid="stAlertContent"] {
-            color: #1F2937 !important;
-        }
+    div[data-testid="stAlert"] * {
+        color: #FFFFFF !important;
     }
 </style>
 """, unsafe_allow_html=True)
