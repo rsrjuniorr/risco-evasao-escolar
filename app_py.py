@@ -78,6 +78,28 @@ modelo = joblib.load("modelo_evasao.pkl")
 # ==========================================
 # PASSO 3: INTERFACE DO SITE (Streamlit)
 # ==========================================
+st.markdown("""
+<style>
+    /* Corrige a cor dos textos nas caixas de alerta */
+    div[data-testid="stAlert"] p,
+    div[data-testid="stAlert"] span,
+    div[data-testid="stAlert"] strong {
+        color: inherit !important;
+    }
+
+    /* Correção para caixas com fundo escuro */
+    div[data-testid="stAlert"] [data-testid="stAlertContent"] {
+        color: #FFFFFF !important;
+    }
+
+    /* Preserva a legibilidade no tema claro */
+    @media (prefers-color-scheme: light) {
+        div[data-testid="stAlert"] [data-testid="stAlertContent"] {
+            color: #1F2937 !important;
+        }
+    }
+</style>
+""", unsafe_allow_html=True)
 st.title("🎓 Monitor de Risco de Evasão Escolar")
 st.write(
     "Esta aplicação utiliza uma **Árvore de Decisão** para estimar o risco de"
