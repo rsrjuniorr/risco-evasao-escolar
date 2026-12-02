@@ -18,13 +18,11 @@ st.markdown(
     """
     <style>
     .stApp {
-        background-color: #F8FAFC;
-    }
-    body, .stMarkdown, .stText, p, span, label {
-        color: #1E293B !important;
+        background-color: var(--background-color);
+        color: var(--text-color);
     }
     </style>
-""",
+    """,
     unsafe_allow_html=True,
 )
 
